@@ -266,6 +266,7 @@ Common benchmarks used to compare AI memory systems on long-term recall and reas
 | LoCoMo | Very long-term conversational memory (QA, event summarization, multimodal dialogue) over ~300-turn, multi-session conversations | [arxiv.org/abs/2402.17753](https://arxiv.org/abs/2402.17753) · [snap-research/locomo](https://github.com/snap-research/locomo) |
 | LongMemEval | Long-term interactive memory across five abilities: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention | [arxiv.org/abs/2410.10813](https://arxiv.org/abs/2410.10813) |
 | EmbodiedMemory-Bench | Embodied memory across 2,554 AI2-THOR episodes: visual recall, dynamic state tracking, interaction outcomes, and experience generalization; evaluated through later actions | [arxiv.org/abs/2609.28236](https://arxiv.org/abs/2609.28236) · [ZJU-OmniAI/Embodied-Omni](https://github.com/ZJU-OmniAI/Embodied-Omni/tree/main/embodied_memory) · [dataset](https://huggingface.co/datasets/lzLiang/EmbodiedMemoryBench) |
+| Knovum | Local-first desktop knowledge workspace keeping the corpus on-device in SQLite with hybrid keyword and semantic search over documents, audio and notes, cited answers, and a loopback MCP server for agents | https://github.com/madebyzan/knovum | Open source | https://github.com/madebyzan/knovum | Memory Tool | Vector, Keyword |
  
 Memory tools often report scores on these (and on additional benchmarks such as ConvoMem and BEAM) — see each project's own README for current numbers.
 
