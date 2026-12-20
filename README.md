@@ -1,4 +1,4 @@
-<h1 align="center"> Awesome AI Memory <p align="center"> <a href="https://discord.gg/tV7pr5XSj7" target="_blank"> <img src="https://img.shields.io/static/v1?label=Join&message=discord!&color=mediumslateblue"> </a> <a href="https://twitter.com/tricalt" target="_blank"> <img src="https://img.shields.io/twitter/follow/tricalt.svg?logo=twitter"> </a> </p> </h1> <h3 align="center"> Add <a href="https://github.com/topoteretes/cognee"> cognee</a> to your AI App </h3> <h5 align="center">🌟 <img src="assets/infographic_v8.png" width="100%" alt="Chart of AI Memory Landscape" /></h5>
+ <h1 align="center"> Awesome AI Memory <p align="center"> <a href="https://discord.gg/tV7pr5XSj7" target="_blank"> <img src="https://img.shields.io/static/v1?label=Join&message=discord!&color=mediumslateblue"> </a> <a href="https://twitter.com/tricalt" target="_blank"> <img src="https://img.shields.io/twitter/follow/tricalt.svg?logo=twitter"> </a> </p> </h1> <h3 align="center"> Add <a href="https://github.com/topoteretes/cognee"> cognee</a> to your AI App </h3> <h5 align="center">🌟 <img src="assets/infographic_v8.png" width="100%" alt="Chart of AI Memory Landscape" /></h5>
 
 
 > A curated list of tools, frameworks, optimizers, and storage layers that give AI apps and agents memory.
@@ -205,6 +205,7 @@ Implementations differ mainly in how they store and retrieve this memory: **vect
 | Sentra | Organization-wide memory for teams and AI agents: bi-temporal fact graph built from 200+ connected tools, served over REST and MCP | https://www.sentra.app/ | Closed | | Memory Tool | Graph, Vector |
 | MemoryRouter | Hosted persistent memory shared across Claude, ChatGPT, coding agents, and any MCP client through a remote MCP server | https://memoryrouter.ai/ | Closed | https://github.com/John-Rood/memoryrouter-sdk | Memory Tool | Vector |
 | Famfol | Shared on-device memory for AI apps on Mac (Claude Code, Codex, Cursor) over MCP, with provenance and a review queue | https://famfol.com/ | Closed | | Memory Tool | Vector |
+| Civyk Recall | Start work in one AI coding agent and continue in another by sharing project memory, skills, semantic code search, and repo wikis across providers. Windows x64 CLI/daemon; Docker Compose server; coordination opt-in and off by default. | https://github.com/civyk-official/civyk-recall | Closed, proprietary; free for personal non-commercial use; per-seat commercial; not open source | https://github.com/civyk-official/civyk-recall | Memory Tool | Vector |
 
 ## LLM frameworks
 
